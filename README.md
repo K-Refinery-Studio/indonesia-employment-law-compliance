@@ -3,7 +3,8 @@
 > 面向在印尼有雇员的中国企业的 HR 与法务：一个**每条结论都能标出依据编号、置信度和官方出处**的印尼劳动用工口径检索助手。
 
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-blue.svg)](LICENSE.txt)
-[![SkillHub](https://img.shields.io/badge/SkillHub-免费安装-orange.svg)](https://skillhub.cn)
+[![SkillHub](https://img.shields.io/badge/SkillHub-免费安装-orange.svg)](https://skillhub.cn/skills/user_85245666/indonesia-employment-law-compliance)
+[![GitHub](https://img.shields.io/github/stars/K-Refinery-Studio/indonesia-employment-law-compliance?style=social)](https://github.com/K-Refinery-Studio/indonesia-employment-law-compliance)
 
 ---
 
@@ -134,4 +135,4 @@ indonesia-employment-law-compliance/
 
 ## 关于更新
 
-2027 年是印尼劳动法的大变之年（1/1 新最低工资、10/28 配套条例出齐）。本 Skill 会持续跟进。如果你发现某个问题"答不了"或"答错了"，欢迎提 [Issue](../../issues) 反馈缺口——**诚实反馈缺口，比假装全能更有价值。**
+2027 年是印尼劳动法的大变之年（1/1 新最低工资、10/28 配套条例出齐）。本 Skill 会持续跟进。如果你发现某个问题"答不了"或"答错了"，欢迎提 [Issue](https://github.com/K-Refinery-Studio/indonesia-employment-law-compliance/issues) 反馈缺口——**诚实反馈缺口，比假装全能更有价值。**
