@@ -1,0 +1,119 @@
+{
+  "package_id": "idn-employment-law-kb",
+  "package_name": "印尼用工法律法规离线知识库包",
+  "package_version": "v1.0.0",
+  "format_version": "1.0",
+  "generated_at": "2026-12-26",
+  "domain": "印尼用工法律法规",
+  "audience": "中国在印尼投资制造业企业的中国驻印尼 HR；供客户自建离线/在线 skill 读取",
+  "language": {
+    "runtime": "zh-CN（中文解释；保留印尼语术语）",
+    "source_excerpts": "id-ID / zh-CN"
+  },
+  "scope_summary": "覆盖印尼全部省市、11 个知识领域；仅公开法律规则与官方说明，不含客户企业内部制度或做法。现行基本法为 UU No.27/2026（2026-10-28 生效）。",
+  "counts": {
+    "units": 45,
+    "by_confidence": {
+      "高": 41,
+      "低": 1,
+      "中": 3
+    },
+    "by_type": {
+      "事实": 1,
+      "规则": 39,
+      "流程": 1,
+      "经验判断": 1,
+      "概念": 2,
+      "原理": 1
+    },
+    "by_topic": {
+      "1. 雇佣关系与劳动合同": 12,
+      "2. 招聘与入职管理": 3,
+      "3. 工资与最低工资": 3,
+      "4. 工时、休息与加班": 3,
+      "5. 休假制度": 2,
+      "6. 社会保险与福利（含社保经办实务口径）": 1,
+      "7. 职业健康与安全（用工侧）": 3,
+      "8. 外籍员工用工管理（含工作许可、薪酬个税边界事项）": 3,
+      "9. 规章制度与员工关系": 3,
+      "10. 解除与终止劳动合同": 9,
+      "11. 劳动争议处理与监管应对": 3
+    },
+    "registered_gap_needs": 10,
+    "registered_gaps_by_status": {
+      "部分支撑": 4,
+      "无材料": 6
+    },
+    "personas": 2,
+    "spec_knowledge_needs": 41
+  },
+  "spec_version": "v1.4",
+  "lifecycle": {
+    "internal_unit_status": "全部 45 条为规格书全流程的‘客户确认’状态，并已由客户方业务人员评审（印尼本地HR、中国驻印尼人力总监）；不等同于行业专家审核。",
+    "operator_test_statement": "操作人于 2026-12-26 告知：客户已完成平台测试并指示直接输出成品包；未向本构建过程提供逐题检索记录或平台明细。",
+    "retrieval_metrics": "未随本包提供逐题原始记录，本包不报告或虚构 Top10/Top3 命中率、拒答率或陷阱题指标。",
+    "release_use": "全部 45 条客户确认单元打包，公开免费发布供通用参考；所有单元基于公开官方来源形成的通用法律规则，不含客户内部制度或个案，不构成法律意见，不替代有资质的印尼律师。"
+  },
+  "confidence_policy": "高=现行官方法规原文直接支持；中=来源/口径有限或经人工下调（KU-0017据官方详情页摘要、KU-0039 BPJS费率说明、KU-0045学理解释）；低=经验性核验方法（KU-0008）。客户评审不提高置信度。",
+  "review_policy": {
+    "high_authority_cycle": "3个月",
+    "next_review_dates": {
+      "2027-03-26": 45
+    },
+    "law": "UU No.27/2026 与配套条例、费率、地方最低工资等会更新，使用前看 next_review_at"
+  },
+  "files": {
+    "handover": "HANDOVER.md",
+    "readme": "README.md",
+    "runtime_schema": "RUNTIME-SCHEMA.md",
+    "knowledge_catalog": "knowledge/catalog.md",
+    "runtime_units": "knowledge/units.jsonl",
+    "search_index": "knowledge/index.json",
+    "topics": "knowledge/topics.json",
+    "gaps": "gaps/gaps.jsonl",
+    "evidence_audit": "provenance/evidence.jsonl",
+    "sources": "provenance/sources-public.json",
+    "lookup_tool": "tools/kb_lookup.py",
+    "skill_template": "skill-template/SKILL.md",
+    "evaluation_questions": "evaluation/retrieval-questions.md"
+  },
+  "runtime_entrypoint": "python tools/kb_lookup.py \"<用户问题>\" --top 5 --json",
+  "recommended_loading": [
+    "SKILL.md只加载使用规则与工具用法",
+    "检索先读 knowledge/index.json 或调用工具",
+    "命中的单元从 units.jsonl 取 body/key_points/scope 等",
+    "仅在追查证据/复核时读取 provenance，不默认塞入模型上下文"
+  ],
+  "notice": "本知识库基于公开官方信息整理，不构成律师意见；缺口中问题必须如实拒答/转人工。",
+  "integrity": {
+    "algorithm": "SHA-256",
+    "file_count": 13,
+    "files": {
+      "HANDOVER.md": "d46330eb886738cb9f734e172115f8e30404ad8938f10e744036742b243a2834",
+      "README.md": "fd9d50c80fc49e9c3bd5095b9d1d98b910da65c4462429fd2b75e191d86cd94a",
+      "RUNTIME-SCHEMA.md": "078df9ea8d647546eb1390c04a8813d929a8fb8e6a1dd0652d0b66ab1c852613",
+      "evaluation/retrieval-questions.md": "514b607446d61e023d153c3252e481537eda46bbe873e63e6007a1aa1b7d0be2",
+      "gaps/gaps.jsonl": "1c5dc6d472279eee31c2c7bf98ff29c523c14f7cd523ab11f07968b197ba4ac4",
+      "knowledge/catalog.md": "d824d511edce81e0ba0ff88a95f1f599d07a6f912f9e2d781a65f75e5173e3e7",
+      "knowledge/index.json": "01ae978107aafdc5c4020bc2cd67284c37f77284c5b5dc835d8d5b0195c98297",
+      "knowledge/topics.json": "6d662ca5324eecb4ace83b42c8d46be813cb6d583a34a45426b8330834c92b1a",
+      "knowledge/units.jsonl": "42e3bb4c80c2d8d22d4c37511214c8be6dcbf7831cbd888bbefa8c2d8ab9f26e",
+      "provenance/evidence.jsonl": "9481104f45463d8d7689dc08bf4f9b75767b4edc8a21d76c3635c8bf66a4ee8c",
+      "provenance/sources-public.json": "6ad9b26d198eee9ea425b8d420b7ea6b6bc619bb89d63803fca0a8252ca6d560",
+      "skill-template/SKILL.md": "7890f689eebc0e2b2027c577739b1a3c8d7696c3dc88e64d1a225f489e0fcf7f",
+      "tools/kb_lookup.py": "64401a831f0d052966326c057f905ffd1e833461db6b70bca70b210670988232"
+    },
+    "archive": "idn-employment-law-kb-v1.0.0.zip",
+    "checksum_manifest": "SHA256SUMS"
+  },
+  "quick_facts": {
+    "units": 45,
+    "gaps": 10,
+    "topics": 11,
+    "confidence_high": 41,
+    "confidence_medium": 3,
+    "confidence_low": 1,
+    "runtime_bytes": 146622,
+    "runtime_lines": 45
+  }
+}
